@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Uludağ Gezisi Otobüs Sorgulama</title>
+<style>
+body { font-family: Arial; background:#eef2f7; text-align:center; padding:40px;}
+.box { background:white; padding:25px; border-radius:12px; max-width:520px; margin:auto; box-shadow:0 5px 15px rgba(0,0,0,0.1);}
+input { width:90%; padding:12px; margin:10px 0; font-size:16px; text-align:center;}
+button { padding:12px 20px; font-size:16px; background:#2b6cb0; color:white; border:none; border-radius:8px; cursor:pointer;}
+.result { margin-top:20px; font-size:18px; font-weight:bold;}
+</style>
+</head>
+<body>
+
+<div class="box">
+<h2>🚌 Uludağ Gezisi Otobüs Sorgulama</h2>
+<p>Adınızı ve soyadınızı yazınız</p>
+<input type="text" id="name" placeholder="Örn: Çınar Berk Över">
+<button onclick="search()">SORGULA</button>
+<div class="result" id="result"></div>
+</div>
+
+<script>
+const students = {
+
+// 🚌 1. OTOBÜS
+"ÇINAR BERK ÖVER":{bus:"1 Nolu Otobüs",plate:"16 BFN 590",seat:"1"},
+"ELİF ÖZ":{bus:"1 Nolu Otobüs",plate:"16 BFN 590",seat:"2"},
+"ÖYKÜ YILDIRIM":{bus:"1 Nolu Otobüs",plate:"16 BFN 590",seat:"3"},
+"ÇINAR ÖZÇİĞDEN":{bus:"1 Nolu Otobüs",plate:"16 BFN 590",seat:"4"},
+"DENİZ YILMAZOĞLU":{bus:"1 Nolu Otobüs",plate:"16 BFN 590",seat:"5"},
+"MEVLİDE NAZAROĞLU":{bus:"1 Nolu Otobüs",plate:"16 BFN 590",seat:"6"},
+"MUSTAFA AKIN":{bus:"1 Nolu Otobüs",plate:"16 BFN 590",seat:"7"},
+"EZGİ KUMRU":{bus:"1 Nolu Otobüs",plate:"16 BFN 590",seat:"8"},
+"BARIŞ YILDIRIM":{bus:"1 Nolu Otobüs",plate:"16 BFN 590",seat:"9"},
+"BETÜL ÖZDEMİR":{bus:"1 Nolu Otobüs",plate:"16 BFN 590",seat:"10"},
+"EMİR HASAN ARAP":{bus:"1 Nolu Otobüs",plate:"16 BFN 590",seat:"11"},
+"EMİR ÖZUZUN":{bus:"1 Nolu Otobüs",plate:"16 BFN 590",seat:"12"},
+"EYMEN KOŞUN":{b
